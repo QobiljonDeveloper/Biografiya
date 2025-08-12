@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  color: #222;
+  background: #f7f7f7;
+}
+
+.site-header {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  padding: 6px 8px;
+}
+
+main {
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.hero {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  background: #fff;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #e9e9e9;
+}
+
+.hero img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about,
+.skills,
+.contact,
+.map {
+  margin-top: 18px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #e9e9e9;
+}
+
+.info-table,
+.skills-table,
+.exp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.info-table th,
+.info-table td,
+.skills-table th,
+.skills-table td,
+.exp-table th,
+.exp-table td {
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.contact-form {
+  display: grid;
+  gap: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-submit {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #0b76ef;
+  color: #fff;
+}
+
+.btn-reset {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #e6e6e6;
+}
+
+.site-footer {
+  margin-top: 24px;
+  padding: 12px 16px;
+  text-align: center;
+  background: #fff;
+  border-top: 1px solid #e0e0e0;
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biografiya — Qisqacha</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Yuldashev Qobiljon</h1>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#about">Haqqimda</a></li>
+          <li><a href="#skills">Ko'nikmalar</a></li>
+          <li><a href="#experience">Tajriba</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="https://via.placeholder.com/160" alt="Profil rasm" />
+        <div>
+          <h2>Yuldashev Qobiljon</h2>
+          <p class="tagline">
+            Bu sahifa mening biografiyam haqida qisqacha so'zlaydi
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <h2>Men Haqqimda</h2>
+        <table class="info-table" border="1">
+          <tr>
+            <th>Tug'ilgan sana</th>
+            <td>014.04.2009</td>
+          </tr>
+          <tr>
+            <th>Manzil</th>
+            <td>Toshkent, O'zbekiston</td>
+          </tr>
+          <tr>
+            <th>Kasb</th>
+            <td>Full-stack dasturchi (o'rganyapman)</td>
+          </tr>
+        </table>
+        <p>
+          Men hozirgi kunda Full-stack dasturchi bo'lish maqsadida Najot ta'lim
+          o'quv markazida taqsil olmoqdaman Backend yo'nalishini tamomladim va
+          Node jsni o'rgandim. Uning Freamworki Express hamda Nest js ni
+          o'rgandim. Devops instrumentlarini ham o'rgandim masalan: CI/CD,
+          Docker.
+        </p>
+      </section>
+
+      <section id="skills" class="skills">
+        <h2>Ko'nikmalar</h2>
+        <ul>
+          <li>HTML — <em>semantik</em></li>
+          <li>CSS — <em>responsive</em>, Flexbox, Grid</li>
+          <li>JavaScript — <em>vanilla</em>, DOM</li>
+          <li>Node.js — <em>Express</em></li>
+        </ul>
+
+        <h3>Daraja jadvali</h3>
+        <table class="skills-table" border="1">
+          <tr>
+            <th>Texnologiya</th>
+            <th>Daraja</th>
+          </tr>
+          <tr>
+            <td>HTML</td>
+            <td>Yaxshi</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>O'rtacha</td>
+          </tr>
+          <tr>
+            <td>Node js</td>
+            <td>Yaxshi</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>O'rganilmoqda</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="map" class="map">
+        <h2>Manzil xaritada</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5983.63703212343!2d69.240073!3d41.299495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b1234567890%3A0xabcdef123456789!2sToshkent!5e0!3m2!1suz!2s!4v1695132970844"
+          width="100%"
+          height="300"
+          style="border: 0"
+        ></iframe>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Kontakt</h2>
+        <form action="#" method="post" class="contact-form">
+          <label for="name">Ism</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Ismingiz"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="email@misol.com"
+            required
+          />
+
+          <label for="message">Xabar</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Xabaringiz"
+          ></textarea>
+
+          <div class="form-row">
+            <input type="checkbox" id="subscribe" name="subscribe" />
+            <label for="subscribe">Yangiliklarga obuna bo'lish</label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn-submit" type="submit">Yuborish</button>
+            <button class="btn-reset" type="reset">Tozalash</button>
+          </div>
+        </form>
+
+        <h3>Tez aloqa</h3>
+        <ul class="contacts-list">
+          <li>Telefon: <a href="tel:+998947091973">+998947091973 </a></li>
+          <li>Email: <a href="mailto:ism@misol.uz">ism@misol.uz</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Ism Familiya — Barchasi himoyalangan.</p>
+      <nav><a href="#">Privacy</a> | <a href="#">Terms</a></nav>
+    </footer>
+  </body>
+</html>
